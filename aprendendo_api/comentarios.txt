@@ -1,0 +1,11 @@
+como rodar o código:
+
+códigos alembic:
+    como iniciar o alembic 1:
+    alembic init alembic
+
+    como fazer um commit do banco no alembic 2:
+    alembic revision --autogenerate -m "criação da tabela registros e tipo gasto"
+
+    como fazer um push do banco no alembic 3:
+    alembic upgrade head
